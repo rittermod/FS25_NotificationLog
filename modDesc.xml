@@ -7,22 +7,23 @@
         <en>Notification log</en>
     </title>
     <description>
-        <en><![CDATA[Notification log
+        <en><![CDATA[
+Notification Log keeps the game's on-screen notifications in an in-game log, so you can read the ones that disappeared before you could.
 
-Did the notifications fly by too fast? Use the Notification log to see all notifications in the current session. 
-Default keybinding is Right Shift + M.
+Top banners, side messages, and blinking warnings vanish quickly. Notification Log records each one as it appears, with the in-game date and time, and shows them all in a log window you open with Right Shift + M.
 
-- Notification Logging: Automatically captures top notifications, side notifications, and blinking warnings
-- GUI Interface: View session notification history in a dialog (accessible via Right Shift + M)
-- Notification Details: Displays the in-game date/time, and notification content
-- Color Preservation: Maintains original notification colors for easy categorization
-- Warning Filtering: Blinking warnings are logged once per source and in-game minute to prevent spam
-- Clear Log: Remove all notifications with a single button
+Features:
+- Logs top notifications, side notifications, and blinking warnings, each with the in-game date and time
+- A blinking warning that keeps repeating is logged once per in-game minute, so one alert never floods the log
+- Log window (Right Shift + M, changeable under Controls) with the newest entries first
+- Side notifications keep their original color; top notifications show in blue and warnings in red
+- Clear the log, after a confirmation
+- Multiplayer: each player keeps their own log of the notifications shown on their own screen
 
-Multiplayer compatible: each player keeps a personal session log of the notifications shown on their own screen.
+Notes:
+- The log is not saved: it starts empty each time you load a savegame
 
-Source code and issue tracker at https://github.com/rittermod/FS25_NotificationLog
-
+Source: https://github.com/rittermod/FS25_NotificationLog
 ]]>        </en>
     </description>
     <extraSourceFiles>

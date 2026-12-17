@@ -1,27 +1,27 @@
-# FS25_NotificationLog
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest_Release-orange?style=for-the-badge&logo=github)](https://github.com/rittermod/FS25_NotificationLog/releases/latest/download/FS25_NotificationLog.zip)
 
-Did the notifications fly by too fast? Use the Notification log to see all notifications in the current session. 
+# Notification Log
 
-**Multiplayer compatible (per-client-local).** Each player keeps a personal session log of the notifications shown on their own screen.
+Notification Log keeps the game's on-screen notifications in an in-game log, so you can read the ones that disappeared before you could.
 
-Default key binding is `Right Shift + M` to open the notification log interface. You can change this in the game settings under "Controls".
-
-Source code and issue tracker at https://github.com/rittermod/FS25_NotificationLog
+Top banners, side messages, and blinking warnings vanish quickly. Notification Log records each one as it appears, with the in-game date and time, and shows them all in a log window you open with Right Shift + M.
 
 ## Features
-- **Notification Logging**: Automatically captures top notifications, side notifications, and blinking warnings
-- **GUI Interface**: View session notification history in a dialog (accessible via Right Shift + M)
-- **Notification Details**: Displays the in-game date/time, and notification content
-- **Color Preservation**: Maintains original notification colors for easy categorization
-- **Warning Filtering**: Blinking warnings are logged once per source and in-game minute to prevent spam
-- **Clear Log**: Remove all notifications with a single button
 
-## Installation
-1. Download the latest release from the [GitHub releases page](https://github.com/rittermod/FS25_NotificationLog/releases/latest)
-2. Move or copy the zip file into your Farming Simulator 2025 mods folder, typically located at:
-   - Windows: `Documents/My Games/FarmingSimulator2025/mods`
-   - macOS: `~/Library/Application Support/FarmingSimulator2025/mods`
-3. Make sure you don't have any older versions of the mod installed in the mods folder
+- Logs top notifications, side notifications, and blinking warnings, each with the in-game date and time
+- A blinking warning that keeps repeating is logged once per in-game minute, so one alert never floods the log
+- Log window (Right Shift + M, changeable under Controls) with the newest entries first
+- Side notifications keep their original color; top notifications show in blue and warnings in red
+- Clear the log, after a confirmation
+- Multiplayer: each player keeps their own log of the notifications shown on their own screen
+
+## Notes
+
+- The log is not saved: it starts empty each time you load a savegame
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ## Screenshots
 Notification log interface showing a list of notifications with date, time, and content.
